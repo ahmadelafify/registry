@@ -3,37 +3,37 @@
   "name": "seshn",
   "version": "0.1.0",
   "description": "Multi-provider Rust coding agent harness with daemon-supervised sessions, Plan/Ask/Code modes, sub-agents, workflows, and CodeGraph.",
-  "repository": "https://github.com/ColdCoreServices/seshn",
+  "repository": "https://github.com/ColdCoreServices/seshn-releases",
   "authors": [
     "Ahmad El-Afify"
   ],
   "license": "MIT",
-  "license_url": "https://github.com/ColdCoreServices/seshn/blob/master/LICENSE",
+  "license_url": "https://github.com/ColdCoreServices/seshn-releases/blob/main/LICENSE",
   "distribution": {
     "binary": {
       "darwin-aarch64": {
-        "archive": "https://github.com/ColdCoreServices/seshn/releases/download/v0.1.0/seshn-darwin-aarch64.tar.gz",
+        "archive": "https://github.com/ColdCoreServices/seshn-releases/releases/download/v0.1.0/seshn-darwin-aarch64.tar.gz",
         "cmd": "./seshn",
         "args": [
           "acp"
         ]
       },
       "darwin-x86_64": {
-        "archive": "https://github.com/ColdCoreServices/seshn/releases/download/v0.1.0/seshn-darwin-x86_64.tar.gz",
+        "archive": "https://github.com/ColdCoreServices/seshn-releases/releases/download/v0.1.0/seshn-darwin-x86_64.tar.gz",
         "cmd": "./seshn",
         "args": [
           "acp"
         ]
       },
       "linux-x86_64": {
-        "archive": "https://github.com/ColdCoreServices/seshn/releases/download/v0.1.0/seshn-linux-x86_64.tar.gz",
+        "archive": "https://github.com/ColdCoreServices/seshn-releases/releases/download/v0.1.0/seshn-linux-x86_64.tar.gz",
         "cmd": "./seshn",
         "args": [
           "acp"
         ]
       },
       "linux-aarch64": {
-        "archive": "https://github.com/ColdCoreServices/seshn/releases/download/v0.1.0/seshn-linux-aarch64.tar.gz",
+        "archive": "https://github.com/ColdCoreServices/seshn-releases/releases/download/v0.1.0/seshn-linux-aarch64.tar.gz",
         "cmd": "./seshn",
         "args": [
           "acp"
